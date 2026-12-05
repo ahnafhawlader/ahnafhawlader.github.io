@@ -217,3 +217,33 @@ footer { border-top: 1px solid var(--line); font-size: .78rem; letter-spacing: .
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; animation-duration: .01ms !important; transition-duration: .01ms !important; }
 }
+
+
+/* Featured glider project */
+.featured-plane { margin: 0 0 48px; padding: 0 0 42px; border-bottom: 1px solid var(--line); scroll-margin-top: 90px; }
+.plane-heading { display: flex; justify-content: space-between; gap: 16px; padding: 13px 0; border-top: 1px solid var(--line); color: var(--cream-dim); font-size: .72rem; text-transform: uppercase; letter-spacing: .12em; font-weight: 700; }
+.plane-layout { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .9fr); gap: clamp(24px, 5vw, 54px); align-items: center; padding: 26px 0 32px; }
+.plane-copy { min-width: 0; }
+.plane-eyebrow { margin: 0 0 12px; color: var(--pink-ink); font-size: .76rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+.plane-copy h3 { font-size: clamp(2.35rem, 5vw, 4rem); letter-spacing: -.055em; line-height: 1.02; }
+.plane-copy p:not(.plane-eyebrow) { color: var(--cream-dim); line-height: 1.55; margin: 19px 0 0; }
+.plane-copy .tag-row { margin-top: 24px; }
+.plane-hero { margin: 0; min-height: 330px; padding: 20px; display: flex; flex-direction: column; justify-content: center; background: #e3e8df; border: 1px solid var(--line); border-radius: 3px; }
+.plane-hero img { display: block; width: 100%; height: auto; max-height: 320px; object-fit: contain; }
+.plane-hero figcaption { margin-top: 12px; color: #315b46; font-size: .73rem; font-weight: 700; text-transform: uppercase; letter-spacing: .11em; }
+.plane-gallery { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; }
+.plane-gallery .plane-shot { aspect-ratio: 1.28; border-radius: 3px; }
+.plane-gallery .plane-shot img { object-fit: cover; }
+.plane-gallery .plane-shot:nth-child(2) img { object-fit: contain; background: #e3e8df; }
+.plane-gallery .plane-shot figcaption { left: 10px; bottom: 9px; font: 700 .73rem var(--font-body); }
+.plane-fineprint { margin: 15px 0 0; max-width: 76ch; color: var(--cream-dim); font-size: .82rem; }
+.home-note { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; }
+.home-note a { color: var(--pink-ink); text-decoration: none; font-weight: 700; }
+.home-note a:hover { text-decoration: underline; }
+@media (max-width: 720px) {
+  .plane-heading { flex-direction: column; gap: 4px; }
+  .plane-layout { grid-template-columns: 1fr; }
+  .plane-hero { min-height: 250px; }
+  .plane-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .plane-gallery .plane-shot { aspect-ratio: 1.15; }
+}
