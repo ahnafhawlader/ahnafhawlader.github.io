@@ -1,6 +1,6 @@
 # Ahnaf's portfolio
 
-Upload all the HTML files to the root of your GitHub Pages repository. The images, CSS, and JavaScript are inside each HTML file, so no assets folder is needed.
+Upload all the HTML files and `minimal.css` to the root of your GitHub Pages repository. The images are embedded in the HTML files, so no assets folder is needed.
 
 index.html is the home page. Each section has its own page.
 
