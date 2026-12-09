@@ -1,7 +1,7 @@
-# Ahnaf's portfolio
+# Ahnaf's portfolio court
 
-Upload all the HTML files and `minimal.css` to the root of your GitHub Pages repository. The images are embedded in the HTML files, so no assets folder is needed.
+Open `index.html` for the home court. The portfolio has separate pages for projects, materials, experience, interests, education, skills, photos, ideas, games, and contact.
 
-index.html is the home page. Each section has its own page.
+Upload every HTML, CSS, and JavaScript file in this folder together to the root of a static host such as GitHub Pages. The photos and project visuals are embedded in their HTML pages, so there are no separate image files to lose. `arena.css` sets the basketball game styling; `minimal.css` and the existing page scripts keep the inner-page layouts and interactions. `arena.js` powers the home shot game and theme switch.
 
-The site uses `minimal.css` for its light and dark design. Keep it beside the HTML files when uploading. The mode switch remembers a visitor’s choice. Photos are embedded in their pages.
+The site has light and dark modes. The mode choice and best shot streak are stored in the visitor's browser.
